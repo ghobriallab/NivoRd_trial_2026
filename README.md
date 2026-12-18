@@ -11,6 +11,10 @@ The associated processed data deposit on Zenodo is referenced via concept
 DOI `10.5281/zenodo.19430235`; the v4-DOR snapshot is at record
 `19988651` (DOI `10.5281/zenodo.19988651`).
 
+**Raw sequencing data:** raw scRNA-seq reads are available through controlled
+access at dbGaP under accession
+[phs004906.v1.p1](https://identifiers.org/dbgap:phs004906.v1.p1).
+
 ## Setup
 
 ```bash
