@@ -12,10 +12,10 @@ import sys
 import urllib.request
 from pathlib import Path
 
-# Update RECORD_ID once the new Zenodo version is published. The
-# concept-DOI URL https://doi.org/10.5281/zenodo.19430235 always
-# resolves to the latest version.
-RECORD_ID = 19988651
+# Zenodo record of deposit v7. Update RECORD_ID and the sizes below if a
+# newer version is published. The concept-DOI URL
+# https://doi.org/10.5281/zenodo.19430235 always resolves to the latest version.
+RECORD_ID = 25399060
 
 # (filename, expected size in bytes)
 # README.md and DATA_DICTIONARY.md sizes are checked loosely (>0) since
@@ -26,8 +26,8 @@ FILES = [
     ("LICENSE", 835),
     ("IMC-import.h5ad", 16836901),
     # Nivo-only filtered (external NBM / ELO reference cohorts removed pre-deposit).
-    ("CD138neg_immune_cells.h5ad", 151844414),
-    ("CD138pos_tumor_cells.h5ad", 53967587),
+    ("CD138neg_immune_cells.h5ad", 150558531),
+    ("CD138pos_tumor_cells.h5ad", 53233285),
     ("phenotyped_canonical.csv", 7152685),
     ("pheno_8clus-sample_pct.csv", 10711),
     ("pheno_8clus-cn_centers.csv", 753),
@@ -38,7 +38,7 @@ FILES = [
     ("gene_expression_summary.csv", 4311),
     ("cytogenetic_validation.csv", 587),
     ("MSigDB_Hallmark_2020.gmt", 44235),
-    ("patient_response_groups.csv", 148),
+    ("patient_response_groups.csv", 183),
 ]
 
 DEST = Path(os.environ.get("NIVO_DATA_DIR", str(Path(__file__).resolve().parent / "data")))

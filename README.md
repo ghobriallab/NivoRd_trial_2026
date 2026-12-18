@@ -8,8 +8,9 @@ nivolumab + lenalidomide + dexamethasone.
 
 **Data:** [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.19430235.svg)](https://doi.org/10.5281/zenodo.19430235)
 The associated processed data deposit on Zenodo is referenced via concept
-DOI `10.5281/zenodo.19430235`; the v4-DOR snapshot is at record
-`19988651` (DOI `10.5281/zenodo.19988651`).
+DOI `10.5281/zenodo.19430235`, which always resolves to the latest version;
+`00_download_data.py` fetches v7, record `25399060`
+(DOI `10.5281/zenodo.25399060`).
 
 **Raw sequencing data:** raw scRNA-seq reads are available through controlled
 access at dbGaP under accession
@@ -19,7 +20,7 @@ access at dbGaP under accession
 
 ```bash
 git clone <this-repo>
-cd 2-Scripts
+cd NivoRd_trial_2026
 pip install -r requirements.txt
 python 00_download_data.py        # fetches data files from Zenodo into data/
 python 11_Fig1B_CD8_abundance.py  # any figure script
@@ -51,8 +52,8 @@ variable is read by `_00_common.py` so figure scripts will pick up the
 custom path.
 
 The scRNA-seq h5ads (`CD138neg_immune_cells.h5ad`,
-`CD138pos_tumor_cells.h5ad`) are part of the v4-DOR deposit
-(`19988651`), filtered to NivoRd trial cells only (Source ∈
+`CD138pos_tumor_cells.h5ad`) are part of the Zenodo deposit
+(`25399060`), filtered to NivoRd trial cells only (Source ∈
 {`Nivo`, `Nivo_post`}; external NBM / ELO reference cohorts removed
 prior to deposit and available from their original published sources).
 `00_download_data.py` fetches them by default along with the IMC and CSV
@@ -119,9 +120,10 @@ Python modules; the numeric prefix follows the underscore.
 
 ## Citation
 
-> Perron N. et al. *Macrophage reprogramming, not CD8 T cell dynamics,
-> characterizes durable disease control following PD-1 blockade in
-> smoldering myeloma.* (Manuscript under review, 2026.)
+> Perron N, Foster K, Mouhieddine TH, et al. *Macrophage reprogramming, not
+> CD8 T cell dynamics, characterizes durable disease control following PD-1
+> blockade in smoldering myeloma.* Leukemia. 2026;40:2622-2626.
+> https://doi.org/10.1038/s41375-026-03092-0
 
 ## Contact
 
